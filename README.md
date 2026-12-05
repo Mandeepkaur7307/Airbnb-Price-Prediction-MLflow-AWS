@@ -110,20 +110,29 @@ The registered model is named `Airbnb_Price_Predictor`.
 This project demonstrates an end-to-end machine learning workflow using AWS S3 and MLflow. Three models were trained and compared, and Random Forest was selected as the best-performing model based on the test evaluation metrics.
 ## 13. MLflow Screenshots
 
+### MLflow Home
+![MLflow Home](screenshots/01_mlflow_home.png)
+
+### Experiment Overview
+![Experiment Overview](screenshots/02_experiment_overview.png)
+
 ### Experiment Runs
-![MLflow Experiment Runs](screenshots/01_experiment_runs.png)
+![Experiment Runs](screenshots/03_experiment_runs.png)
 
-### Random Forest Evaluation
-![Random Forest Metrics](screenshots/02_random_forest_metrics.png)
+### Best Model Metrics
+![Best Model Metrics](screenshots/04_best_model_metrics.png)
 
-### Linear Regression Evaluation
-![Linear Regression Metrics](screenshots/03_linear_regression_metrics.png)
+### Random Forest Metrics
+![Random Forest Metrics](screenshots/05_random_forest_metrics.png)
 
-### Gradient Boosting Evaluation
-![Gradient Boosting Metrics](screenshots/04_gradient_boosting_metrics.png)
+### Linear Regression Metrics
+![Linear Regression Metrics](screenshots/06_linear_regression_metrics.png)
 
-### Registered Model
-![MLflow Model Registry](screenshots/05_model_registry.png)
+### Gradient Boosting Metrics
+![Gradient Boosting Metrics](screenshots/07_gradient_boosting_metrics.png)
 
-### Registered Model Version
-![Model Version](screenshots/06_model_version.png)
+### Registered Models
+![Registered Models](screenshots/08_registered_models.png)
+
+### Model Version
+![Model Version](screenshots/09_model_version.png)
