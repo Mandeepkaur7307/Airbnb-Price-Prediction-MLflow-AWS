@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+.aws/
+*.pem
+
+# MLflow local files
+mlflow.db
+mlruns/
+artifacts/
+
+# Ignore raw dataset only
+data/raw/*.csv
+AB_NYC_2019_data.csv
+
+# System files
+.DS_Store
+Thumbs.db
